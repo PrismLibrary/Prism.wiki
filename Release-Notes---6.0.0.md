@@ -1,8 +1,7 @@
 ## Prism
-*Namespaces*
 * Moved MVVM, PubSubEvents, and Logging in core PCL
 
-*Bootstrapper*
+*Namespaces*
 * Removed Microsoft.Practices from all namespaces
 
 *MVVM*
