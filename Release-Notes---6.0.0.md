@@ -1,11 +1,11 @@
 ## Prism
-* Moved MVVM, PubSubEvents, and Logging in core PCL
+* Moved MVVM, PubSubEvents, and Logging in core PCL (**breaking**)
 
 *Namespaces*
-* Removed Microsoft.Practices from all namespaces
+* Removed Microsoft.Practices from all namespaces (**breaking**)
 
 *MVVM*
-* ViewModelLocator convention change to append "Model" for views that end in "View", and to append "ViewModel" otherwise.
+* ViewModelLocator convention change to append "Model" for views that end in "View", and to append "ViewModel" otherwise. (**breaking**)
 
 *Commanding*
 * Added ObservesProperty method which automatically listens for property change notifications and automatically calls RaiseCanExecuteChanged
@@ -13,13 +13,13 @@
 
 ## Prism.Wpf
 *Namespaces*
-* Removed Microsoft.Practices from all namespaces
+* Removed Microsoft.Practices from all namespaces (**breaking**)
 
 *Bootstrapper*
 * Added ConfigureViewModelLocator virtual method
 
 *Interactivity*
-* Interactivity is now part of Prism.Wpf
+* Interactivity is now part of Prism.Wpf (**breaking**)
 * Added virtual CreateWindow method to PopupWindowAction
 * Added AutoEnable property to InvokeCommandAction to turn off the disabling of objects
 * Added WindowStyle property to PopupWindowAction
@@ -49,7 +49,7 @@
 
 *ViewModelLocationProvider*
 * Moved ViewModelLocator into Prism.Wpf
-* Change AutowireViewModelChanged to provide a call back to set DataContext (Removes need for IView)
+* Change AutowireViewModelChanged to provide a call back to set DataContext (Removes need for IView) (**breaking**)
 
 *BindableBase*
 * Add CallerMemberName to OnPropertyChanged
@@ -57,8 +57,8 @@
 *Regions*
 * Removed RegionManagerExtentions.cs
 * Moved all RegionManagerExtensions into IRegionManager
-* Changed NavigationParameters to derive from Dictionary<string, object>
-* Fixed bug which allowed duplicate parameters in NavigationContext
+* Changed NavigationParameters to derive from Dictionary<string, object> (**breaking**)
+* Fixed bug which allowed duplicate parameters in NavigationContext (**breaking**)
 * Added RequestNavigateAsync methods to region navigation
 
 ##Prism.Wpf.Unity
