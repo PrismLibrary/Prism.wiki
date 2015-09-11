@@ -60,7 +60,6 @@
 * Moved all RegionManagerExtensions into IRegionManager
 * Changed NavigationParameters to derive from Dictionary<string, object> (**breaking**)
 * Fixed bug which allowed duplicate parameters in NavigationContext (**breaking**)
-* Added RequestNavigateAsync methods to region navigation
 
 ##Prism.Wpf.Unity
 * Added RegisterTypeForNavigation extension method to make it easier to register types for Prism navigation
