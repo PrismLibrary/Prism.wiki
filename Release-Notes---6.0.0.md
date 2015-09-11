@@ -19,7 +19,7 @@
 * Added ConfigureViewModelLocator virtual method
 
 *Interactivity*
-* Interactivity is now part of Prism.Wpf (**breaking**)
+* Interactivity is now part of Prism.Wpf
 * Added virtual CreateWindow method to PopupWindowAction
 * Added AutoEnable property to InvokeCommandAction to turn off the disabling of objects
 * Added WindowStyle property to PopupWindowAction
@@ -49,7 +49,8 @@
 
 *ViewModelLocationProvider*
 * Moved ViewModelLocator into Prism.Wpf
-* Change AutowireViewModelChanged to provide a call back to set DataContext (Removes need for IView) (**breaking**)
+* Change AutowireViewModelChanged to provide a call back to set DataContext (Removes need for IView) 
+* Removed IView (**breaking**)
 
 *BindableBase*
 * Add CallerMemberName to OnPropertyChanged
