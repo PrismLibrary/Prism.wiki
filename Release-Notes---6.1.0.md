@@ -21,7 +21,7 @@
 
 [See all completed issues in this release](https://github.com/PrismLibrary/Prism/issues?q=milestone%3A%22%5BXF%5D+6.0+RTM+Release%22+is%3Aclosed)
 
-RTM Nuget Packages have now been created for Prism for Xamarin.Forms.  Unity has been separated out of the Prism.Forms preview packages and can now be found in the [Prism.Unity](https://www.nuget.org/packages/Prism.Unity/) package.  To upgrade your current prview apps, simply install the [Prism.Unity](https://www.nuget.org/packages/Prism.Unity/) NuGet package.
+RTM Nuget Packages have now been created for Prism for Xamarin.Forms.  Unity has been separated out of the Prism.Forms preview packages and can now be found in the [Prism.Unity](https://www.nuget.org/packages/Prism.Unity/) package.  To upgrade your current Prism.Forms preview apps, simply install the [Prism.Unity](https://www.nuget.org/packages/Prism.Unity/) NuGet package.
 
 * Released Prism.Forms v6.0 as RTM
 * Added dialog service
