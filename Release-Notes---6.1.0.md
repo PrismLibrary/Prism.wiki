@@ -15,7 +15,7 @@
 
 [See all completed issues in this release](https://github.com/PrismLibrary/Prism/issues?q=milestone%3A%22%5BUWP%5D+6.0+RTM+Release%22+is%3Aclosed)
 
-* Initial Release of Prism for Universal Windows Platform 6.0
+* Initial Release of Prism for Universal Windows Platform
 
 ## Prism for Xamarin.Forms (6.0)
 
