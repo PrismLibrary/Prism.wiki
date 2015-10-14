@@ -5,7 +5,7 @@
 [See all issues completed in this release](https://github.com/PrismLibrary/Prism/issues?q=milestone%3A%22%5BWPF%5D+Prism+6.1.0%22+is%3Aclosed)
 
 * Upgraded to Unity 4.0.1
-* Reverted NavigationParameters back to IEnumerable<KeyValuePair<string, object>> (**Breaking from 6.0**)
+* Reverted NavigationParameters back to `IEnumerable<KeyValuePair<string, object>>` (**Breaking from 6.0**)
 * Fixed issue #169: WindowStyle on PopupWindowAction for third party window is not working as expected.
 * Fixed Issue #170: Please provide one more extension method for UnityContainer to register type for navigation without a key (fixed for Unity, Autofac, and StructureMap)
 * Fixed Issue # 176: Experience error after upgrading to Unity 4
