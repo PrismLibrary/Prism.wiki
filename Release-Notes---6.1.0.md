@@ -1,5 +1,7 @@
 **Breaking Change** - Signed all Prism assemblies with strong name. With the exception of Prism.Forms.dll, and Prism.Unity.Forms.dll, because Xamarin assemblies are not signed.
 
+- View the [ReadMe](https://github.com/PrismLibrary/Prism/blob/master/README.md) for the new NuGet packages for UWP and Xamarin.Forms
+
 ## Prism for WPF (6.1)
 
 [See all issues completed in this release](https://github.com/PrismLibrary/Prism/issues?q=milestone%3A%22%5BWPF%5D+Prism+6.1.0%22+is%3Aclosed)
