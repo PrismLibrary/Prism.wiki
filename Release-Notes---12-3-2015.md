@@ -1,5 +1,5 @@
 ## Prism for WPF (6.1.1-pre1)
-* Added default buttons to Notification dialogs
+* PopupWindowAction - Added default buttons to Notification dialogs
 * Fixed #174: PopupWindowAction - Improved CenterOverAssociatedObject logic
 * Fixed #175: PopupWindowAction - added StartupWindowLocation property
 * Fixed #228: PopupWindowAction - set window owner
