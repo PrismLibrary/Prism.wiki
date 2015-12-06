@@ -5,7 +5,9 @@
 * Fixed #228: PopupWindowAction - set window owner
 
 ## Prism for UWP (6.0.2-pre1)
-* TBD
+
+* Added NavigationStateChanged event to DeviceGestureService.
+* Refactored BackStack manipulation on the IFrameFacade interface.
 
 ## Prism for Xamarin.Forms (6.2.0-pre1)
 
