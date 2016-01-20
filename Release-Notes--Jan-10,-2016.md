@@ -28,6 +28,7 @@
 * INavigationService methods now returns a Task for async/await scenarios
 * Added IConfirmNavigationAsync interface for async/await scenarios
 * Improved INavigationService.GoBack logic.
+* Added absolute URI functionality - replace entire application nav stack when using absolute URI
 
 Prism.Unity.Forms
 * Deprecated UnityBootstrapper
