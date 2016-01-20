@@ -5,6 +5,7 @@
 * Fixed #228: PopupWindowAction - set window owner
 * Fixed #371: Ability to clear all views from a region
 * Fixed #385: TriggerParameterPath in InvokeCommandAction
+* Fixed #382: Exception thrown when removing views from AllActiveRegion when view/viewModel has KeepAlive = false
 
 ## Prism for UWP (6.0.2-pre1)
 
