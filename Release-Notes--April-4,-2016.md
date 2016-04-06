@@ -1,5 +1,7 @@
 ## Prism for Xamarin.Forms (6.2.0-pre4)
 
+Navigation logic improvements.
+
 * Added Modularity
 * Fixed #451: launch modal from master page
 * Fixed #492: MasterDetail OnNavigatedFrom with NavigationPage
