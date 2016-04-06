@@ -12,7 +12,7 @@
 * Added NavigationStateChanged event to DeviceGestureService.
 * Refactored BackStack manipulation on the IFrameFacade interface.
 
-## Prism for Xamarin.Forms (6.2.0-pre3)
+## Prism for Xamarin.Forms (6.2.0-pre4)
 
 * Added support for [Ninject]() container
 * Added URI based navigation
@@ -30,6 +30,11 @@
 * Added IConfirmNavigationAsync interface for async/await scenarios
 * Improved INavigationService.GoBack logic.
 * Added absolute URI functionality - replace entire application nav stack when using absolute URI
+* Added Modularity
+* Fixed #451: launch modal from master page
+* Fixed #492: MasterDetail OnNavigatedFrom with NavigationPage
+* Fixed #460: Issue with OnNavigatedTo in Modal push
+* Fixed #516: PrismApplication constructor protected and virtual member call
 
 Prism.Unity.Forms
 * Deprecated UnityBootstrapper
