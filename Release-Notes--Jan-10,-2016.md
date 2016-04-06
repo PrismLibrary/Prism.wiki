@@ -12,7 +12,7 @@
 * Added NavigationStateChanged event to DeviceGestureService.
 * Refactored BackStack manipulation on the IFrameFacade interface.
 
-## Prism for Xamarin.Forms (6.2.0-pre4)
+## Prism for Xamarin.Forms (6.2.0-pre3)
 
 * Added support for [Ninject]() container
 * Added URI based navigation
