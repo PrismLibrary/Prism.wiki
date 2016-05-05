@@ -1,4 +1,4 @@
-## Prism for Xamarin.Forms (6.2.0-pre3)
+## Prism for Xamarin.Forms (6.2.0-pre5)
 
 * Upgraded to Xamarin.Forms 2.3.0.28-pre2
 * Fixed #451: launch modal from master page
