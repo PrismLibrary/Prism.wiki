@@ -9,5 +9,8 @@
 * Fixed #616: OnNavigatedFrom not called when using absolute URI
 * Fixed #618:  Unable to register multiple platform specific types or platform specific singletons
 * Fixed #666: Improve RegisterTypeForNavigation<TVIew, TVIewModel>()
-* Fixed #673: Removed NavigateAsync<TViewModel> (Breaking)
+* Fixed #673: Removed NavigateAsync<TViewModel> **(Breaking)**
 * Fixed #675: Improve MasterDetailPage with NavigationPage scenarios with INavigationPageOptions
+
+* Changed RegisterTypeForNavigation<TView, TVIewModel>() **(Breaking)**.  It now uses the TViewModel provided as the BindingContext via the ViewModelocator, and no longer uses the TVIewModel.Full name as the navigation key. It follows the standard registration key conventions.
+
