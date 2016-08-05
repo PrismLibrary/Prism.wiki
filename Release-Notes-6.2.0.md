@@ -1,4 +1,11 @@
 ## Prism (6.1)
+* PopupWindowAction - Added default buttons to Notification dialogs
+* Fixed #174: PopupWindowAction - Improved CenterOverAssociatedObject logic
+* Fixed #175: PopupWindowAction - added StartupWindowLocation property
+* Fixed #228: PopupWindowAction - set window owner
+* Fixed #371: Ability to clear all views from a region
+* Fixed #385: TriggerParameterPath in InvokeCommandAction
+* Fixed #382: Exception thrown when removing views from AllActiveRegion when view/viewModel has KeepAlive = false
 * Fixed #322: DelegateCommandBase - ObservesProperty raised from background thread throws InvalidOperationException
 * Fixed #482: Provide a PubSubEvent without a payload
 * Fixed #571: Extended ViewModelLocator to bypass conventions and provide different ViewModels based on type
