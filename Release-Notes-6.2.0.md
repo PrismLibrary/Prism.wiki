@@ -16,7 +16,7 @@
 * INavigationService.GoBackAsync now returns boolean
 * Added Modularity
 
-####Bugs Fixed####
+####Issues Fixed####
 * Fixed #388: MasterDetail navigation doesn't close drawer when navigating to the same page
 * Fixed #408: Modal navigation while wrapping target pages in NavigationPage does not animate
 * Fixed #451: launch modal from master page
