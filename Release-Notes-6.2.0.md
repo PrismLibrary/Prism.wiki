@@ -33,8 +33,8 @@
 * Fixed #618:  Unable to register multiple platform specific types or platform specific singletons
 * Fixed #637: UWP: Navigating with Absolute Uri and back button remaining
 * Fixed #649: DisplayActionSheet broken on iOS
-* Fixed #666: Improve RegisterTypeForNavigation<TView, TViewModel>(**Breaking**) - It now uses the TViewModel provided as the BindingContext via the ViewModelocator, and no longer uses the TViewModel.Full name as the navigation key. It follows the standard registration key conventions.
-* Fixed #673: Removed NavigateAsync<TViewModel> (**Breaking**)
+* Fixed #666: Improve `RegisterTypeForNavigation<TView, TViewModel>`(**Breaking**) - It now uses the TViewModel provided as the BindingContext via the ViewModelocator, and no longer uses the TViewModel.Full name as the navigation key. It follows the standard registration key conventions.
+* Fixed #673: Removed `NavigateAsync<TViewModel>` (**Breaking**)
 * Fixed #675: Improve MasterDetailPage with NavigationPage scenarios with INavigationPageOptions
 
 ####Unity####
