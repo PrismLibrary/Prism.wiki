@@ -7,7 +7,6 @@
 ## Prism for Xamarin.Forms (6.2)
 * Removed INavigationPageProvider (**Breaking**)
 * Removed NavigationPageProviderAttribute (**Breaking**)
-* Added new OnInitialized method that should be used to call the NavigationService.NavigateAsync method to navigate to the MainPage
 * Added Uri based navigation
 * Added Deep linking support
 * Added absolute URI functionality - replace entire application nav stack when using absolute URI
@@ -17,6 +16,7 @@
 * INavigationService.GoBackAsync now returns boolean
 * Added Modularity
 
+###Bugs Fixed###
 * Fixed #388: MasterDetail navigation doesn't close drawer when navigating to the same page
 * Fixed #408: Modal navigation while wrapping target pages in NavigationPage does not animate
 * Fixed #451: launch modal from master page
