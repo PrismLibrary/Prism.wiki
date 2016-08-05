@@ -38,18 +38,18 @@
 * Fixed #675: Improve MasterDetailPage with NavigationPage scenarios with INavigationPageOptions
 
 ####Unity####
-Removed UnityBootstrapper (**Breaking**)
-Added PrismApplication
+* Removed UnityBootstrapper (**Breaking**)
+* Added PrismApplication
 
 ####Ninject####
-Removed NinjectBootstrapper (**Breaking**)
-Added PrismApplication
-Renamed Kernal property to Container
-Renamed CreateKernal to CreateContainer
-Renamed ConfigureKernal to ConfigureContainer
+* Removed NinjectBootstrapper (**Breaking**)
+* Added PrismApplication
+* Renamed Kernal property to Container
+* Renamed CreateKernal to CreateContainer
+* Renamed ConfigureKernal to ConfigureContainer
 
 ####DryIoC####
-Added support for DryIoC container
+* Added support for DryIoC container
 
 ## Prism for WPF (6.2)
 * Added default buttons to Notification dialogs
