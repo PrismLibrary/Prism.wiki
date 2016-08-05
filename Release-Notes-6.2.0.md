@@ -16,7 +16,7 @@
 * INavigationService.GoBackAsync now returns boolean
 * Added Modularity
 
-###Bugs Fixed###
+####Bugs Fixed####
 * Fixed #388: MasterDetail navigation doesn't close drawer when navigating to the same page
 * Fixed #408: Modal navigation while wrapping target pages in NavigationPage does not animate
 * Fixed #451: launch modal from master page
@@ -37,18 +37,18 @@
 * Fixed #673: Removed NavigateAsync<TViewModel> (**Breaking**)
 * Fixed #675: Improve MasterDetailPage with NavigationPage scenarios with INavigationPageOptions
 
-###Unity###
+####Unity####
 Removed UnityBootstrapper (**Breaking**)
 Added PrismApplication
 
-###Ninject###
+####Ninject####
 Removed NinjectBootstrapper (**Breaking**)
 Added PrismApplication
 Renamed Kernal property to Container
 Renamed CreateKernal to CreateContainer
 Renamed ConfigureKernal to ConfigureContainer
 
-###DryIoC###
+####DryIoC####
 Added support for DryIoC container
 
 ## Prism for WPF (6.2)
