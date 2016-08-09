@@ -1,4 +1,4 @@
-## Prism (6.1)
+## Prism (6.2)
 * PopupWindowAction - Added default buttons to Notification dialogs
 * Fixed #174: PopupWindowAction - Improved CenterOverAssociatedObject logic
 * Fixed #175: PopupWindowAction - added StartupWindowLocation property
