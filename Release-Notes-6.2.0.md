@@ -12,6 +12,7 @@
 * Fixed #608: Command CanExecuteChanged handlers no longer run on the UI thread
 
 ## Prism for Xamarin.Forms (6.2)
+* ViewModelLocator.AuowireViewModel is now done automatically. This is now an opt-out feature (**Breaking**)
 * Removed INavigationPageProvider (**Breaking**)
 * Removed NavigationPageProviderAttribute (**Breaking**)
 * Added Uri based navigation
