@@ -41,3 +41,4 @@ INavigationAware has been separated into two separate interfaces; INavigatedAwar
 * Removed strong naming
 * #281: Added a hook to provide restoring the application state
 * #795: Fix resuming from suspension (without termination)
+* #907: Unity container is null OnBackgroundActivated
