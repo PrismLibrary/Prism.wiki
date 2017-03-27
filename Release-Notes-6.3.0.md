@@ -7,6 +7,11 @@ DelegateCommandBase API changes. Only impacts you if you derive from DelegateCom
 
 DelegateCommand.ObservesCanExecute signature change to from ObservesCanExecute((o) => Property) to simplified ObservesCanExecute(() => Property). **Breaking**
 
+#### BindableBase Changes:
+* Added new RaisePropertyChanged method
+* OnPropertChanged([CallerMemberName] string propertyName = null) has been marked as obsolete. **Use RaisePropertyChanged**
+* OnPropertyChanged<T>(Expression<Func<T>> propertyExpression) has been marked as obsolete. **Use RaisePropertyChanged(nameof(PropertyName))**
+
 ## Prism for Xamarin.Forms (6.3)
 * Fixed #714: EventToCommand behavior
 * Fixed #744: INavigationAware not called on hardware/software back buttons
@@ -36,11 +41,6 @@ Added IApplicationStore to expose Application.Properties and Application.SavePro
 #### Navigation Updates:
 * IConfirmNavigationAware and IConfirmNavigationAwareAync no longer implements INavigationAware **Breaking**
 * INavigationAware has been separated into two separate interfaces; INavigatedAware and INavigatingAware
-
-#### BindableBase Changes:
-* Added new RaisePropertyChanged method
-* OnPropertChanged([CallerMemberName] string propertyName = null) has been marked as obsolete. **Use RaisePropertyChanged**
-* OnPropertyChanged<T>(Expression<Func<T>> propertyExpression) has been marked as obsolete. **Use RaisePropertyChanged(nameof(PropertyName))**
 
 ## Prism for WPF (6.3)
 * Fixed #432: Add WindowContentType for PopupWindowAction 
